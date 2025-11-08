@@ -1,0 +1,70 @@
+{
+  "company": {
+    "name": "TechCorp Solutions",
+    "founded": 2015,
+    "headquarters": "San Francisco, CA",
+    "employees": 250,
+    "industry": "Software Development"
+  },
+  "products": [
+    {
+      "name": "CloudSync Pro",
+      "description": "Enterprise cloud synchronization platform",
+      "version": "2.1.4",
+      "features": [
+        "Real-time synchronization",
+        "Advanced security encryption",
+        "Multi-platform support",
+        "Automated backup"
+      ],
+      "pricing": {
+        "basic": "$29/month",
+        "professional": "$79/month",
+        "enterprise": "$199/month"
+      }
+    },
+    {
+      "name": "DataAnalytics Suite",
+      "description": "Comprehensive business intelligence tool",
+      "version": "1.8.2",
+      "features": [
+        "Real-time dashboards",
+        "Predictive analytics",
+        "Custom reporting",
+        "API integration"
+      ],
+      "pricing": {
+        "starter": "$49/month",
+        "business": "$149/month",
+        "enterprise": "$399/month"
+      }
+    }
+  ],
+  "services": {
+    "consulting": {
+      "description": "Strategic technology consulting",
+      "specialties": [
+        "Cloud migration",
+        "Digital transformation",
+        "System integration"
+      ]
+    },
+    "support": {
+      "description": "24/7 technical support",
+      "response_time": "2 hours",
+      "channels": ["Phone", "Email", "Live chat", "Remote assistance"]
+    }
+  },
+  "recent_news": [
+    {
+      "date": "2024-01-15",
+      "title": "TechCorp Launches AI-Powered Analytics",
+      "summary": "New AI features added to DataAnalytics Suite for improved insights"
+    },
+    {
+      "date": "2024-01-10",
+      "title": "Partnership with Microsoft Azure",
+      "summary": "Strategic partnership announced for enhanced cloud services"
+    }
+  ]
+}

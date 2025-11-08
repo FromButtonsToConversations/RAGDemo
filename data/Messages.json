@@ -1,0 +1,1002 @@
+[
+  {
+    "id": "17dcbb73-e421-411d-9575-15abfc16a86f",
+    "member_id": "98b4b3b4-1a51-4369-89d3-4cd068a130c7",
+    "subject": "Complaint",
+    "message": "Is there parking available for members?",
+    "timestamp": "2025-10-28T16:26:48.063975",
+    "status": "resolved",
+    "priority": "high",
+    "category": "equipment"
+  },
+  {
+    "id": "3f242e7e-2bed-40d7-b47c-a2c621b46f9b",
+    "member_id": "8d8e5d0b-e45c-43a6-ac62-db6f21aaf937",
+    "subject": "General Question",
+    "message": "I'm having trouble with the mobile app. Can someone help me?",
+    "timestamp": "2025-10-28T16:27:17.284252",
+    "status": "closed",
+    "priority": "medium",
+    "category": "general"
+  },
+  {
+    "id": "e7b9ff9a-2fd4-4e0f-bba6-63333e9a7120",
+    "member_id": "6a4dbd6f-b727-439b-a13b-7dfe24ac1f35",
+    "subject": "Complaint",
+    "message": "The treadmill in section A is making a strange noise. Could someone check it?",
+    "timestamp": "2025-10-28T16:26:23.559848",
+    "status": "in_progress",
+    "priority": "high",
+    "category": "membership"
+  },
+  {
+    "id": "273bf0e3-9cbb-4cc8-a571-3eda227ea2d9",
+    "member_id": "bcff407a-0ead-4de9-ba01-d51e9b7a6ca0",
+    "subject": "Payment Question",
+    "message": "Can I get a refund for the personal training session I missed?",
+    "timestamp": "2025-10-28T16:25:31.565340",
+    "status": "closed",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "4a0f6ef3-949e-4527-b4b1-bf58b4ff9486",
+    "member_id": "bcff407a-0ead-4de9-ba01-d51e9b7a6ca0",
+    "subject": "Class Schedule",
+    "message": "Hi, I'd like to schedule a personal training session for next week.",
+    "timestamp": "2025-10-28T16:26:39.683089",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "compliment"
+  },
+  {
+    "id": "653af190-0682-4a0f-8aea-b679232dc56c",
+    "member_id": "d5956fcc-215e-460c-acf3-d922b9495ae1",
+    "subject": "Service Request",
+    "message": "Can I get a refund for the personal training session I missed?",
+    "timestamp": "2025-10-28T16:28:04.221380",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "general"
+  },
+  {
+    "id": "ecc56ada-7bc6-48b1-84d3-40679ee2d401",
+    "member_id": "35dd7ec2-9a8e-408d-a31e-f89a25aa4dac",
+    "subject": "Equipment Issue",
+    "message": "I'm interested in the nutrition consultation. How do I book it?",
+    "timestamp": "2025-10-28T16:24:44.832160",
+    "status": "closed",
+    "priority": "medium",
+    "category": "billing"
+  },
+  {
+    "id": "618b41c4-1580-4c58-ad6c-95b209f41523",
+    "member_id": "2409033d-2fbe-4a7b-ad60-592ae21fb87b",
+    "subject": "Payment Question",
+    "message": "I'd like to change my payment method from credit card to bank transfer.",
+    "timestamp": "2025-10-28T16:25:16.189491",
+    "status": "resolved",
+    "priority": "high",
+    "category": "general"
+  },
+  {
+    "id": "c7f9a6f1-8529-4bb4-b927-d59e0362bc52",
+    "member_id": "e6516034-7016-468c-856a-17f28d780bd3",
+    "subject": "Membership Inquiry",
+    "message": "Is there parking available for members?",
+    "timestamp": "2025-10-28T16:25:44.177891",
+    "status": "resolved",
+    "priority": "high",
+    "category": "classes"
+  },
+  {
+    "id": "b99e4350-9ec1-4d60-b06b-bc38895f2a95",
+    "member_id": "d5458c71-3539-4d01-8e5d-e9a6f2289aed",
+    "subject": "General Question",
+    "message": "Are there any group fitness classes for seniors?",
+    "timestamp": "2025-10-28T16:25:35.729582",
+    "status": "new",
+    "priority": "low",
+    "category": "equipment"
+  },
+  {
+    "id": "f856b729-3b1d-422f-aa41-43d03a1ad8dd",
+    "member_id": "d5458c71-3539-4d01-8e5d-e9a6f2289aed",
+    "subject": "Complaint",
+    "message": "What time do the morning yoga classes start?",
+    "timestamp": "2025-10-28T16:25:43.557356",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "complaint"
+  },
+  {
+    "id": "cecfc3fe-b187-43a0-b97f-9d1e0f6323a9",
+    "member_id": "98b4b3b4-1a51-4369-89d3-4cd068a130c7",
+    "subject": "General Question",
+    "message": "I'd like to change my payment method from credit card to bank transfer.",
+    "timestamp": "2025-10-28T16:25:18.750491",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "compliment"
+  },
+  {
+    "id": "64d1eb4e-f431-4fe4-88dd-8151fb2a6de5",
+    "member_id": "099cd0ff-bcea-4411-b9df-b636f89e6099",
+    "subject": "Payment Question",
+    "message": "I'd like to change my payment method from credit card to bank transfer.",
+    "timestamp": "2025-10-28T16:24:59.536196",
+    "status": "closed",
+    "priority": "high",
+    "category": "equipment"
+  },
+  {
+    "id": "ae127f2a-dd76-4ef6-b3fa-a76fa59de78a",
+    "member_id": "099cd0ff-bcea-4411-b9df-b636f89e6099",
+    "subject": "Payment Question",
+    "message": "I lost my membership card. Can I get a replacement?",
+    "timestamp": "2025-10-28T16:26:41.353669",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "general"
+  },
+  {
+    "id": "0c96dec1-b551-4924-aaac-249214f1111c",
+    "member_id": "a59f4642-672d-4047-80b3-0de8e17c0bdf",
+    "subject": "Equipment Issue",
+    "message": "What time do the morning yoga classes start?",
+    "timestamp": "2025-10-28T16:28:54.086535",
+    "status": "in_progress",
+    "priority": "low",
+    "category": "membership"
+  },
+  {
+    "id": "fa5804e5-e7eb-4731-877b-c7db7c959d79",
+    "member_id": "85f90759-85a1-4278-a1f9-3fa8dcc8ec6f",
+    "subject": "General Question",
+    "message": "Can I freeze my membership for 2 months while I'm traveling?",
+    "timestamp": "2025-10-28T16:25:48.953857",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "classes"
+  },
+  {
+    "id": "6397fb60-14f3-4def-a7b0-4ed1ade2f9cd",
+    "member_id": "cb2cada0-3e2a-4802-9fca-6e075edb2511",
+    "subject": "Complaint",
+    "message": "I lost my membership card. Can I get a replacement?",
+    "timestamp": "2025-10-28T16:25:42.166487",
+    "status": "closed",
+    "priority": "high",
+    "category": "compliment"
+  },
+  {
+    "id": "32221ff0-d7b8-48b9-9298-f43dd369699d",
+    "member_id": "5d1e25a8-3f9d-4acb-b048-ea0401c9501a",
+    "subject": "Payment Question",
+    "message": "Is there a nutritionist available for consultation?",
+    "timestamp": "2025-10-28T16:24:27.785029",
+    "status": "in_progress",
+    "priority": "low",
+    "category": "billing"
+  },
+  {
+    "id": "72eefad7-10b4-4ea5-9109-1e4b1a0562e0",
+    "member_id": "6a4dbd6f-b727-439b-a13b-7dfe24ac1f35",
+    "subject": "Complaint",
+    "message": "The locker room needs more towels. Could you restock them?",
+    "timestamp": "2025-10-28T16:27:33.755295",
+    "status": "resolved",
+    "priority": "high",
+    "category": "classes"
+  },
+  {
+    "id": "f28d8dbe-2c10-4e72-a277-269cdbc39999",
+    "member_id": "c1ff7cc9-eae7-4f9e-b343-bb34ccf3e932",
+    "subject": "Compliment",
+    "message": "I lost my membership card. Can I get a replacement?",
+    "timestamp": "2025-10-28T16:26:37.868594",
+    "status": "new",
+    "priority": "high",
+    "category": "classes"
+  },
+  {
+    "id": "f5d6f46d-b896-44e1-8d1c-832391929b43",
+    "member_id": "45fe96c7-d2de-4e42-89d0-8c3cbff01367",
+    "subject": "Class Schedule",
+    "message": "I'd like to change my payment method from credit card to bank transfer.",
+    "timestamp": "2025-10-28T16:27:36.993841",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "billing"
+  },
+  {
+    "id": "8d79afa9-258e-4ff8-b578-2b7ac58eaa16",
+    "member_id": "a7c0acad-c177-4a60-a46d-bca3016c65e3",
+    "subject": "Membership Inquiry",
+    "message": "Can I get a refund for the personal training session I missed?",
+    "timestamp": "2025-10-28T16:24:24.841090",
+    "status": "in_progress",
+    "priority": "high",
+    "category": "complaint"
+  },
+  {
+    "id": "1fcc831a-c03a-4dc6-bac6-af4b80923bfb",
+    "member_id": "85f90759-85a1-4278-a1f9-3fa8dcc8ec6f",
+    "subject": "Complaint",
+    "message": "Is the pool open on weekends? I'm planning to bring my kids.",
+    "timestamp": "2025-10-28T16:27:45.292369",
+    "status": "resolved",
+    "priority": "high",
+    "category": "billing"
+  },
+  {
+    "id": "42b805bb-02b1-4adb-b163-c0b1010161f7",
+    "member_id": "61d661d4-d519-406a-988b-da6a769853ba",
+    "subject": "Complaint",
+    "message": "Is the pool open on weekends? I'm planning to bring my kids.",
+    "timestamp": "2025-10-28T16:24:30.630105",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "0c7f89e8-3514-4574-abfc-054816263270",
+    "member_id": "d52c9090-6659-428d-90d3-19d2470c16c9",
+    "subject": "Payment Question",
+    "message": "What time do the morning yoga classes start?",
+    "timestamp": "2025-10-28T16:29:38.156951",
+    "status": "closed",
+    "priority": "medium",
+    "category": "general"
+  },
+  {
+    "id": "5e50b4d7-c4ef-47ea-a35f-e82239b4cebe",
+    "member_id": "d1da92d7-9cc7-44a1-97e1-06a529c67fb3",
+    "subject": "Class Schedule",
+    "message": "My membership expires next month. How do I renew?",
+    "timestamp": "2025-10-28T16:25:19.689066",
+    "status": "closed",
+    "priority": "high",
+    "category": "membership"
+  },
+  {
+    "id": "664186b8-07c0-4812-89e6-26863de16596",
+    "member_id": "2d2a5361-4c7e-4888-aaaa-5248bb45ad8f",
+    "subject": "Equipment Issue",
+    "message": "Is there parking available for members?",
+    "timestamp": "2025-10-28T16:24:28.952790",
+    "status": "new",
+    "priority": "high",
+    "category": "equipment"
+  },
+  {
+    "id": "50e3004d-cdf5-4330-b8fb-e8f0f3ccc10b",
+    "member_id": "939c79dc-4bc2-4360-97d3-cc1fe3c954d3",
+    "subject": "General Question",
+    "message": "Can I get a refund for the personal training session I missed?",
+    "timestamp": "2025-10-28T16:28:07.445756",
+    "status": "new",
+    "priority": "medium",
+    "category": "general"
+  },
+  {
+    "id": "3fc7806f-97b0-431b-93b4-bfd9499eb7c6",
+    "member_id": "45fe96c7-d2de-4e42-89d0-8c3cbff01367",
+    "subject": "Membership Inquiry",
+    "message": "The treadmill in section A is making a strange noise. Could someone check it?",
+    "timestamp": "2025-10-28T16:28:30.827133",
+    "status": "new",
+    "priority": "low",
+    "category": "membership"
+  },
+  {
+    "id": "b5c896e1-ba77-44e0-accb-d542c8437281",
+    "member_id": "8e05134e-651f-43aa-b01f-cf4de8306a63",
+    "subject": "Service Request",
+    "message": "I'm interested in upgrading to the Family+Coaching plan. What's the process?",
+    "timestamp": "2025-10-28T16:28:32.602111",
+    "status": "closed",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "134c694a-8d75-40d6-bb45-1f1a7ac5607f",
+    "member_id": "073c49d7-d5a0-4ab0-9917-823410aa846f",
+    "subject": "Service Request",
+    "message": "I'd like to cancel my membership. What's the cancellation policy?",
+    "timestamp": "2025-10-28T16:26:54.720061",
+    "status": "closed",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "7045fd67-45c3-49e3-b667-406ac60bb59f",
+    "member_id": "a7c0acad-c177-4a60-a46d-bca3016c65e3",
+    "subject": "Equipment Issue",
+    "message": "The treadmill in section A is making a strange noise. Could someone check it?",
+    "timestamp": "2025-10-28T16:26:54.589381",
+    "status": "closed",
+    "priority": "medium",
+    "category": "billing"
+  },
+  {
+    "id": "4eebcc02-ffb0-4b76-bb4e-09ea47cfe0d9",
+    "member_id": "8d8e5d0b-e45c-43a6-ac62-db6f21aaf937",
+    "subject": "Compliment",
+    "message": "Is the pool open on weekends? I'm planning to bring my kids.",
+    "timestamp": "2025-10-28T16:26:45.321239",
+    "status": "closed",
+    "priority": "medium",
+    "category": "membership"
+  },
+  {
+    "id": "ca9689eb-9311-4b4d-8940-700ce1c5e287",
+    "member_id": "c1ff7cc9-eae7-4f9e-b343-bb34ccf3e932",
+    "subject": "Class Schedule",
+    "message": "Are there any group fitness classes for seniors?",
+    "timestamp": "2025-10-28T16:27:29.448787",
+    "status": "closed",
+    "priority": "medium",
+    "category": "membership"
+  },
+  {
+    "id": "4bca7d79-f9de-4f73-918a-0f9277e9f2b2",
+    "member_id": "27fd1770-5de1-42c9-8454-7813f051d1bf",
+    "subject": "General Question",
+    "message": "I'm having trouble with the mobile app. Can someone help me?",
+    "timestamp": "2025-10-28T16:26:19.091970",
+    "status": "closed",
+    "priority": "low",
+    "category": "billing"
+  },
+  {
+    "id": "8fd8d21c-2f13-4a97-9eb9-005a766f545c",
+    "member_id": "d52c9090-6659-428d-90d3-19d2470c16c9",
+    "subject": "General Question",
+    "message": "The gym seems crowded in the evenings. Do you have any recommendations?",
+    "timestamp": "2025-10-28T16:25:54.427247",
+    "status": "in_progress",
+    "priority": "low",
+    "category": "general"
+  },
+  {
+    "id": "5089a8a5-b89d-405e-a540-ae5000b91746",
+    "member_id": "e2f7ca0e-02d0-4b42-a981-c55d38fb93d2",
+    "subject": "Membership Inquiry",
+    "message": "I'd like to change my payment method from credit card to bank transfer.",
+    "timestamp": "2025-10-28T16:29:03.888184",
+    "status": "in_progress",
+    "priority": "high",
+    "category": "membership"
+  },
+  {
+    "id": "343d5e24-856a-48f9-94c9-6db3deae04da",
+    "member_id": "e2f7ca0e-02d0-4b42-a981-c55d38fb93d2",
+    "subject": "Membership Inquiry",
+    "message": "I'm having trouble with the mobile app. Can someone help me?",
+    "timestamp": "2025-10-28T16:25:52.237977",
+    "status": "resolved",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "80a14d80-71e7-4d7d-b130-b355c9add0c4",
+    "member_id": "939c79dc-4bc2-4360-97d3-cc1fe3c954d3",
+    "subject": "Membership Inquiry",
+    "message": "I'm having trouble with the mobile app. Can someone help me?",
+    "timestamp": "2025-10-28T16:26:08.974280",
+    "status": "new",
+    "priority": "high",
+    "category": "complaint"
+  },
+  {
+    "id": "76379623-1f81-433c-9fb6-2776a8cebee0",
+    "member_id": "19e5cd4a-07e6-4a46-a350-63df90ed3cd9",
+    "subject": "Service Request",
+    "message": "Is the pool open on weekends? I'm planning to bring my kids.",
+    "timestamp": "2025-10-28T16:24:15.872285",
+    "status": "closed",
+    "priority": "high",
+    "category": "complaint"
+  },
+  {
+    "id": "a47d3eb0-6029-45c1-8ff2-68d1248b7926",
+    "member_id": "43b4dab6-74e2-4add-a45f-57baa1e4b3fb",
+    "subject": "Service Request",
+    "message": "Hi, I'd like to schedule a personal training session for next week.",
+    "timestamp": "2025-10-28T16:26:08.719483",
+    "status": "in_progress",
+    "priority": "low",
+    "category": "equipment"
+  },
+  {
+    "id": "3a82eb84-85f9-4d25-bc81-9ec9ced85fd8",
+    "member_id": "98b4b3b4-1a51-4369-89d3-4cd068a130c7",
+    "subject": "Payment Question",
+    "message": "I'm having trouble with the mobile app. Can someone help me?",
+    "timestamp": "2025-10-28T16:27:59.287935",
+    "status": "closed",
+    "priority": "medium",
+    "category": "compliment"
+  },
+  {
+    "id": "93ad3059-1976-4c5e-b491-69e7828ac613",
+    "member_id": "5d1e25a8-3f9d-4acb-b048-ea0401c9501a",
+    "subject": "Service Request",
+    "message": "Can I freeze my membership for 2 months while I'm traveling?",
+    "timestamp": "2025-10-28T16:28:55.545753",
+    "status": "closed",
+    "priority": "medium",
+    "category": "compliment"
+  },
+  {
+    "id": "b4f48ff1-925f-4779-a5a6-51c95a032324",
+    "member_id": "f5256f74-348e-413e-89f8-5190d37108b3",
+    "subject": "Service Request",
+    "message": "Is the pool open on weekends? I'm planning to bring my kids.",
+    "timestamp": "2025-10-28T16:27:30.210179",
+    "status": "resolved",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "a6e04d90-1fe0-40fd-bd7e-380b0cdea5d0",
+    "member_id": "19feab00-d4df-4b0d-83bb-cb9e074f0d9d",
+    "subject": "Compliment",
+    "message": "What time do the morning yoga classes start?",
+    "timestamp": "2025-10-28T16:25:25.737752",
+    "status": "new",
+    "priority": "medium",
+    "category": "compliment"
+  },
+  {
+    "id": "065568f4-72b9-4a62-88cc-cf204b8d6933",
+    "member_id": "7f250446-dd28-4f74-977b-336c29ff1d12",
+    "subject": "Equipment Issue",
+    "message": "Is there a nutritionist available for consultation?",
+    "timestamp": "2025-10-28T16:27:43.453007",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "complaint"
+  },
+  {
+    "id": "d5f0e52f-2140-4b60-838d-0fd9cee31e34",
+    "member_id": "8b240138-6fb3-47f7-b89e-8ba2dc9f3d68",
+    "subject": "Service Request",
+    "message": "Can I get a refund for the personal training session I missed?",
+    "timestamp": "2025-10-28T16:24:38.478973",
+    "status": "new",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "b91b2daa-64da-4609-9f49-b141a4013ef4",
+    "member_id": "939c79dc-4bc2-4360-97d3-cc1fe3c954d3",
+    "subject": "General Question",
+    "message": "I lost my membership card. Can I get a replacement?",
+    "timestamp": "2025-10-28T16:30:05.425232",
+    "status": "in_progress",
+    "priority": "high",
+    "category": "membership"
+  },
+  {
+    "id": "50ffe69e-5288-479c-b8ad-8cc97dae31d2",
+    "member_id": "25dea941-34e0-4c6f-bb28-1189279fa62c",
+    "subject": "Complaint",
+    "message": "Are there any group fitness classes for seniors?",
+    "timestamp": "2025-10-28T16:28:07.217093",
+    "status": "closed",
+    "priority": "medium",
+    "category": "complaint"
+  },
+  {
+    "id": "845a5d4d-9f9f-4ff1-8a09-c9d2aa27f0c2",
+    "member_id": "b92af239-6892-45b6-b693-86c488e4b328",
+    "subject": "Service Request",
+    "message": "Are there any group fitness classes for seniors?",
+    "timestamp": "2025-10-28T16:29:43.666144",
+    "status": "resolved",
+    "priority": "high",
+    "category": "general"
+  },
+  {
+    "id": "9710491c-1351-4c34-8a16-c8018532e18a",
+    "member_id": "073c49d7-d5a0-4ab0-9917-823410aa846f",
+    "subject": "Service Request",
+    "message": "I'm interested in upgrading to the Family+Coaching plan. What's the process?",
+    "timestamp": "2025-10-28T16:29:42.703421",
+    "status": "closed",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "b40570bc-c7d3-4681-bf4c-743948988581",
+    "member_id": "52855a23-5c75-4232-bd53-c898e8a4f110",
+    "subject": "Class Schedule",
+    "message": "The gym seems crowded in the evenings. Do you have any recommendations?",
+    "timestamp": "2025-10-28T16:30:13.977622",
+    "status": "new",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "126396d1-b066-4044-b260-9afbb18858e6",
+    "member_id": "2409033d-2fbe-4a7b-ad60-592ae21fb87b",
+    "subject": "Equipment Issue",
+    "message": "I lost my membership card. Can I get a replacement?",
+    "timestamp": "2025-10-28T16:26:41.919422",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "compliment"
+  },
+  {
+    "id": "ef70d549-2b7a-4db9-b516-19858767f5e6",
+    "member_id": "ada67a63-992f-491e-9b6b-62670d887963",
+    "subject": "Payment Question",
+    "message": "I'd like to cancel my membership. What's the cancellation policy?",
+    "timestamp": "2025-10-28T16:27:35.535482",
+    "status": "in_progress",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "18cfe448-059e-4b20-b98a-665c4110a3c1",
+    "member_id": "cb2cada0-3e2a-4802-9fca-6e075edb2511",
+    "subject": "Payment Question",
+    "message": "Hi, I'd like to schedule a personal training session for next week.",
+    "timestamp": "2025-10-28T16:28:18.187659",
+    "status": "closed",
+    "priority": "low",
+    "category": "equipment"
+  },
+  {
+    "id": "038d66c7-5b9b-4be5-8a28-6c00b30780a9",
+    "member_id": "d52c9090-6659-428d-90d3-19d2470c16c9",
+    "subject": "Payment Question",
+    "message": "My membership expires next month. How do I renew?",
+    "timestamp": "2025-10-28T16:30:07.798151",
+    "status": "closed",
+    "priority": "medium",
+    "category": "classes"
+  },
+  {
+    "id": "eeef5164-f3f6-47d2-af02-a033b69f7413",
+    "member_id": "ada67a63-992f-491e-9b6b-62670d887963",
+    "subject": "General Question",
+    "message": "I'm interested in the nutrition consultation. How do I book it?",
+    "timestamp": "2025-10-28T16:24:14.368481",
+    "status": "closed",
+    "priority": "high",
+    "category": "membership"
+  },
+  {
+    "id": "ee8fe479-c78a-4cf3-a862-a96addd34323",
+    "member_id": "4e08f691-028d-43b0-94d4-9630644b245b",
+    "subject": "Complaint",
+    "message": "Is there parking available for members?",
+    "timestamp": "2025-10-28T16:29:36.689725",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "classes"
+  },
+  {
+    "id": "95eafa98-83db-49ec-a41f-6e8c72f3008e",
+    "member_id": "2508d4cf-4450-4928-b298-9669219bf085",
+    "subject": "Class Schedule",
+    "message": "Can I get a refund for the personal training session I missed?",
+    "timestamp": "2025-10-28T16:28:55.725485",
+    "status": "closed",
+    "priority": "medium",
+    "category": "general"
+  },
+  {
+    "id": "444a4166-ad80-4741-8626-07357c2b1185",
+    "member_id": "61d661d4-d519-406a-988b-da6a769853ba",
+    "subject": "Payment Question",
+    "message": "Are there any group fitness classes for seniors?",
+    "timestamp": "2025-10-28T16:28:20.737810",
+    "status": "closed",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "c856bf41-2cf3-4af0-bed2-9629d62b255c",
+    "member_id": "35dd7ec2-9a8e-408d-a31e-f89a25aa4dac",
+    "subject": "Service Request",
+    "message": "Can I bring a guest to the gym? What are the guest policies?",
+    "timestamp": "2025-10-28T16:28:40.973038",
+    "status": "in_progress",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "aa992dcd-c0e2-41bd-a15e-c3cbc7433a78",
+    "member_id": "c04aecd8-449e-483a-a994-32c7151f16bd",
+    "subject": "Equipment Issue",
+    "message": "The gym seems crowded in the evenings. Do you have any recommendations?",
+    "timestamp": "2025-10-28T16:29:37.747035",
+    "status": "new",
+    "priority": "medium",
+    "category": "complaint"
+  },
+  {
+    "id": "e6bcaaaa-3ace-47b6-939d-e7a81ee5212d",
+    "member_id": "43b4dab6-74e2-4add-a45f-57baa1e4b3fb",
+    "subject": "Complaint",
+    "message": "I lost my membership card. Can I get a replacement?",
+    "timestamp": "2025-10-28T16:25:29.564347",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "complaint"
+  },
+  {
+    "id": "426cbd5b-64d1-4e50-87bc-d436b2e072d3",
+    "member_id": "c1ff7cc9-eae7-4f9e-b343-bb34ccf3e932",
+    "subject": "Membership Inquiry",
+    "message": "I'd like to change my payment method from credit card to bank transfer.",
+    "timestamp": "2025-10-28T16:29:11.496366",
+    "status": "resolved",
+    "priority": "high",
+    "category": "compliment"
+  },
+  {
+    "id": "c551701d-fe3d-437a-8186-1e5ebf796964",
+    "member_id": "fe8f4022-9ed2-4b91-981e-b36717b98a45",
+    "subject": "Payment Question",
+    "message": "Hi, I'd like to schedule a personal training session for next week.",
+    "timestamp": "2025-10-28T16:30:05.938728",
+    "status": "closed",
+    "priority": "high",
+    "category": "complaint"
+  },
+  {
+    "id": "5db98d85-5508-423a-a3ac-0b66a8e124f9",
+    "member_id": "ada67a63-992f-491e-9b6b-62670d887963",
+    "subject": "Class Schedule",
+    "message": "What's the policy on bringing outside food and drinks?",
+    "timestamp": "2025-10-28T16:30:05.141475",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "compliment"
+  },
+  {
+    "id": "848e8be2-f745-4bee-ad1c-4e22d68026d1",
+    "member_id": "27fd1770-5de1-42c9-8454-7813f051d1bf",
+    "subject": "Class Schedule",
+    "message": "The locker room needs more towels. Could you restock them?",
+    "timestamp": "2025-10-28T16:28:32.693840",
+    "status": "new",
+    "priority": "medium",
+    "category": "general"
+  },
+  {
+    "id": "ccdf8cfa-74cc-4f35-87da-3a254e0d6be3",
+    "member_id": "8d8e5d0b-e45c-43a6-ac62-db6f21aaf937",
+    "subject": "Payment Question",
+    "message": "Hi, I'd like to schedule a personal training session for next week.",
+    "timestamp": "2025-10-28T16:25:58.156625",
+    "status": "in_progress",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "2b5d6e6a-7118-488e-a397-81930a2018fc",
+    "member_id": "19e5cd4a-07e6-4a46-a350-63df90ed3cd9",
+    "subject": "Class Schedule",
+    "message": "I'm interested in the nutrition consultation. How do I book it?",
+    "timestamp": "2025-10-28T16:26:52.571666",
+    "status": "resolved",
+    "priority": "low",
+    "category": "compliment"
+  },
+  {
+    "id": "66e068ba-513f-4683-aa55-baa62a4569f6",
+    "member_id": "8d8e5d0b-e45c-43a6-ac62-db6f21aaf937",
+    "subject": "Complaint",
+    "message": "I'm interested in the nutrition consultation. How do I book it?",
+    "timestamp": "2025-10-28T16:24:47.211352",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "complaint"
+  },
+  {
+    "id": "8fdd0bcc-c760-4f06-a45b-386c7422ed0b",
+    "member_id": "52855a23-5c75-4232-bd53-c898e8a4f110",
+    "subject": "Compliment",
+    "message": "My membership expires next month. How do I renew?",
+    "timestamp": "2025-10-28T16:24:57.075761",
+    "status": "new",
+    "priority": "medium",
+    "category": "billing"
+  },
+  {
+    "id": "1e2b9021-62fe-4d46-a25b-7bf8af42c1fb",
+    "member_id": "e2f7ca0e-02d0-4b42-a981-c55d38fb93d2",
+    "subject": "Class Schedule",
+    "message": "What time do the morning yoga classes start?",
+    "timestamp": "2025-10-28T16:25:19.210783",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "compliment"
+  },
+  {
+    "id": "3ae66278-0a73-410d-bd8e-9d0777db8e21",
+    "member_id": "d5956fcc-215e-460c-acf3-d922b9495ae1",
+    "subject": "Class Schedule",
+    "message": "Is the pool open on weekends? I'm planning to bring my kids.",
+    "timestamp": "2025-10-28T16:28:32.250623",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "540f6e23-7025-4006-90e2-3df128ea7155",
+    "member_id": "52855a23-5c75-4232-bd53-c898e8a4f110",
+    "subject": "Membership Inquiry",
+    "message": "I'm having trouble with the mobile app. Can someone help me?",
+    "timestamp": "2025-10-28T16:25:12.274880",
+    "status": "closed",
+    "priority": "low",
+    "category": "complaint"
+  },
+  {
+    "id": "2addd647-d1e4-4ad3-ad7a-16e87c1a3c64",
+    "member_id": "a7c0acad-c177-4a60-a46d-bca3016c65e3",
+    "subject": "Compliment",
+    "message": "I'd like to change my payment method from credit card to bank transfer.",
+    "timestamp": "2025-10-28T16:27:01.761053",
+    "status": "resolved",
+    "priority": "low",
+    "category": "membership"
+  },
+  {
+    "id": "c9813290-4e66-4aae-acc7-c104b69ab167",
+    "member_id": "cb2cada0-3e2a-4802-9fca-6e075edb2511",
+    "subject": "Payment Question",
+    "message": "What's the policy on bringing outside food and drinks?",
+    "timestamp": "2025-10-28T16:24:31.742383",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "general"
+  },
+  {
+    "id": "7bf835f6-38b3-46f1-851f-94dc8b4debf0",
+    "member_id": "35dd7ec2-9a8e-408d-a31e-f89a25aa4dac",
+    "subject": "Payment Question",
+    "message": "What time do the morning yoga classes start?",
+    "timestamp": "2025-10-28T16:25:55.703043",
+    "status": "closed",
+    "priority": "medium",
+    "category": "membership"
+  },
+  {
+    "id": "1327632b-1268-4ed1-ab04-6a754a2b6f32",
+    "member_id": "52855a23-5c75-4232-bd53-c898e8a4f110",
+    "subject": "Compliment",
+    "message": "The treadmill in section A is making a strange noise. Could someone check it?",
+    "timestamp": "2025-10-28T16:25:48.168951",
+    "status": "new",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "52f99a3f-67b3-48d7-a368-89126f8b0a8d",
+    "member_id": "98b4b3b4-1a51-4369-89d3-4cd068a130c7",
+    "subject": "Equipment Issue",
+    "message": "Hi, I'd like to schedule a personal training session for next week.",
+    "timestamp": "2025-10-28T16:25:06.948537",
+    "status": "closed",
+    "priority": "low",
+    "category": "membership"
+  },
+  {
+    "id": "65cdda61-8751-42c8-a1f9-c8700ae22ab5",
+    "member_id": "c1ff7cc9-eae7-4f9e-b343-bb34ccf3e932",
+    "subject": "Service Request",
+    "message": "Can I bring a guest to the gym? What are the guest policies?",
+    "timestamp": "2025-10-28T16:24:53.249649",
+    "status": "resolved",
+    "priority": "medium",
+    "category": "compliment"
+  },
+  {
+    "id": "5f3d17bf-5994-4e6e-bbab-0de9a0052b61",
+    "member_id": "d5956fcc-215e-460c-acf3-d922b9495ae1",
+    "subject": "Service Request",
+    "message": "I'm interested in the nutrition consultation. How do I book it?",
+    "timestamp": "2025-10-28T16:25:00.407773",
+    "status": "in_progress",
+    "priority": "high",
+    "category": "billing"
+  },
+  {
+    "id": "43ba26eb-4cc5-4d1b-bb00-ce9d63c8c10d",
+    "member_id": "2409033d-2fbe-4a7b-ad60-592ae21fb87b",
+    "subject": "Payment Question",
+    "message": "What time do the morning yoga classes start?",
+    "timestamp": "2025-10-28T16:25:11.270654",
+    "status": "closed",
+    "priority": "high",
+    "category": "complaint"
+  },
+  {
+    "id": "0a1fbbbd-5639-4e74-b1f9-b46870a213ed",
+    "member_id": "c1ff7cc9-eae7-4f9e-b343-bb34ccf3e932",
+    "subject": "Membership Inquiry",
+    "message": "Is there a nutritionist available for consultation?",
+    "timestamp": "2025-10-28T16:28:24.188612",
+    "status": "resolved",
+    "priority": "high",
+    "category": "membership"
+  },
+  {
+    "id": "c9060327-4b7e-45c9-b630-8ec40dda240f",
+    "member_id": "f9fc43e9-878d-4774-90ee-d55449ba64e5",
+    "subject": "General Question",
+    "message": "The gym seems crowded in the evenings. Do you have any recommendations?",
+    "timestamp": "2025-10-28T16:25:40.180054",
+    "status": "in_progress",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "cc449256-0acb-4fcc-946d-c652232e7d02",
+    "member_id": "2409033d-2fbe-4a7b-ad60-592ae21fb87b",
+    "subject": "Membership Inquiry",
+    "message": "I lost my membership card. Can I get a replacement?",
+    "timestamp": "2025-10-28T16:29:56.140919",
+    "status": "resolved",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "54fa5d01-4fc5-4a78-9775-6e5f884112d0",
+    "member_id": "a7c0acad-c177-4a60-a46d-bca3016c65e3",
+    "subject": "Membership Inquiry",
+    "message": "What's the policy on bringing outside food and drinks?",
+    "timestamp": "2025-10-28T16:25:29.078955",
+    "status": "new",
+    "priority": "medium",
+    "category": "general"
+  },
+  {
+    "id": "192320ff-efdd-4a47-a5f3-c61ba9ca8f8a",
+    "member_id": "25dea941-34e0-4c6f-bb28-1189279fa62c",
+    "subject": "Membership Inquiry",
+    "message": "I lost my membership card. Can I get a replacement?",
+    "timestamp": "2025-10-28T16:26:06.846768",
+    "status": "closed",
+    "priority": "medium",
+    "category": "membership"
+  },
+  {
+    "id": "52d90c47-3ee0-4c22-8268-2235cd7edeb4",
+    "member_id": "61d661d4-d519-406a-988b-da6a769853ba",
+    "subject": "Complaint",
+    "message": "I'd like to change my payment method from credit card to bank transfer.",
+    "timestamp": "2025-10-28T16:27:27.206763",
+    "status": "resolved",
+    "priority": "high",
+    "category": "billing"
+  },
+  {
+    "id": "0a9ed8b7-1bee-4f66-b34f-6e9676ebe08b",
+    "member_id": "6a4dbd6f-b727-439b-a13b-7dfe24ac1f35",
+    "subject": "Equipment Issue",
+    "message": "Is there a nutritionist available for consultation?",
+    "timestamp": "2025-10-28T16:27:08.111978",
+    "status": "closed",
+    "priority": "low",
+    "category": "classes"
+  },
+  {
+    "id": "22418dea-da44-4dad-adcc-cdd1c8487b81",
+    "member_id": "b92af239-6892-45b6-b693-86c488e4b328",
+    "subject": "Compliment",
+    "message": "I lost my membership card. Can I get a replacement?",
+    "timestamp": "2025-10-28T16:27:55.826988",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "classes"
+  },
+  {
+    "id": "57111e6b-72f2-4b94-a819-fe0c0ed12c1c",
+    "member_id": "5d1e25a8-3f9d-4acb-b048-ea0401c9501a",
+    "subject": "Equipment Issue",
+    "message": "Is there parking available for members?",
+    "timestamp": "2025-10-28T16:24:17.553774",
+    "status": "in_progress",
+    "priority": "medium",
+    "category": "classes"
+  },
+  {
+    "id": "55d43a6e-40bf-402b-bfef-67f63e998947",
+    "member_id": "d1da92d7-9cc7-44a1-97e1-06a529c67fb3",
+    "subject": "Equipment Issue",
+    "message": "I'd like to cancel my membership. What's the cancellation policy?",
+    "timestamp": "2025-10-28T16:25:17.978458",
+    "status": "new",
+    "priority": "low",
+    "category": "billing"
+  },
+  {
+    "id": "a0626444-dcdd-4341-9b12-e3a057263c34",
+    "member_id": "5222cbff-418f-42dc-b6ad-922cd75c7da1",
+    "subject": "General Question",
+    "message": "Can I freeze my membership for 2 months while I'm traveling?",
+    "timestamp": "2025-10-28T16:27:02.663638",
+    "status": "closed",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "eba97bb3-5761-4335-9a1e-25e6c43debe4",
+    "member_id": "af1866d9-4cba-4306-95f5-16f4e96c9738",
+    "subject": "Service Request",
+    "message": "I'm interested in upgrading to the Family+Coaching plan. What's the process?",
+    "timestamp": "2025-10-28T16:25:10.196852",
+    "status": "new",
+    "priority": "high",
+    "category": "equipment"
+  },
+  {
+    "id": "0a428a8c-5d6f-441c-967e-a751e9e13b22",
+    "member_id": "8d8e5d0b-e45c-43a6-ac62-db6f21aaf937",
+    "subject": "Membership Inquiry",
+    "message": "Is the pool open on weekends? I'm planning to bring my kids.",
+    "timestamp": "2025-10-28T16:24:26.441192",
+    "status": "closed",
+    "priority": "medium",
+    "category": "billing"
+  },
+  {
+    "id": "d708b421-0540-40be-b21f-d08d9cb1f6ee",
+    "member_id": "27fd1770-5de1-42c9-8454-7813f051d1bf",
+    "subject": "Payment Question",
+    "message": "The gym seems crowded in the evenings. Do you have any recommendations?",
+    "timestamp": "2025-10-28T16:26:14.118653",
+    "status": "resolved",
+    "priority": "high",
+    "category": "compliment"
+  },
+  {
+    "id": "34649830-c962-493c-b613-11eda7299042",
+    "member_id": "e2f7ca0e-02d0-4b42-a981-c55d38fb93d2",
+    "subject": "Complaint",
+    "message": "Can I get a refund for the personal training session I missed?",
+    "timestamp": "2025-10-28T16:24:25.696489",
+    "status": "closed",
+    "priority": "low",
+    "category": "membership"
+  },
+  {
+    "id": "dce174a5-7f99-48d6-972d-bb46a7524950",
+    "member_id": "8d8e5d0b-e45c-43a6-ac62-db6f21aaf937",
+    "subject": "General Question",
+    "message": "The locker room needs more towels. Could you restock them?",
+    "timestamp": "2025-10-28T16:25:02.828663",
+    "status": "closed",
+    "priority": "high",
+    "category": "billing"
+  },
+  {
+    "id": "a708e4d2-b215-49cd-a73a-e8f4586d99f3",
+    "member_id": "d5956fcc-215e-460c-acf3-d922b9495ae1",
+    "subject": "Compliment",
+    "message": "Can I bring a guest to the gym? What are the guest policies?",
+    "timestamp": "2025-10-28T16:28:55.348467",
+    "status": "closed",
+    "priority": "medium",
+    "category": "equipment"
+  },
+  {
+    "id": "7b54f2e6-a70d-4343-a0b8-936d8dc27e75",
+    "member_id": "d1da92d7-9cc7-44a1-97e1-06a529c67fb3",
+    "subject": "Class Schedule",
+    "message": "Is there a nutritionist available for consultation?",
+    "timestamp": "2025-10-28T16:29:07.000017",
+    "status": "resolved",
+    "priority": "high",
+    "category": "membership"
+  }
+]

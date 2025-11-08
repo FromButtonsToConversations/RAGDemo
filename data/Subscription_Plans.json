@@ -1,0 +1,66 @@
+[
+  {
+    "id": "031edde0-3186-440e-8810-f4083a79c640",
+    "name": "Individual",
+    "description": "Basic individual membership with access to gym facilities",
+    "price": 49.99,
+    "billing_cycle": "monthly",
+    "max_members": 1,
+    "includes_coaching": false,
+    "features": [
+      "Access to all gym equipment",
+      "Locker room access",
+      "Basic fitness assessment"
+    ]
+  },
+  {
+    "id": "4e033986-378a-42cd-9946-142ef82618ff",
+    "name": "Family",
+    "description": "Family membership for up to 4 family members",
+    "price": 89.99,
+    "billing_cycle": "monthly",
+    "max_members": 4,
+    "includes_coaching": false,
+    "features": [
+      "Access to all gym equipment",
+      "Locker room access",
+      "Basic fitness assessment",
+      "Family fitness classes"
+    ]
+  },
+  {
+    "id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "name": "Individual+Coaching",
+    "description": "Individual membership with personal coaching sessions",
+    "price": 149.99,
+    "billing_cycle": "monthly",
+    "max_members": 1,
+    "includes_coaching": true,
+    "coaching_sessions_per_month": 4,
+    "features": [
+      "Access to all gym equipment",
+      "Locker room access",
+      "Basic fitness assessment",
+      "4 personal training sessions per month",
+      "Nutrition consultation"
+    ]
+  },
+  {
+    "id": "de220d63-4240-4305-9a32-0ebc4d900904",
+    "name": "Family+Coaching",
+    "description": "Family membership with personal coaching sessions",
+    "price": 199.99,
+    "billing_cycle": "monthly",
+    "max_members": 4,
+    "includes_coaching": true,
+    "coaching_sessions_per_month": 6,
+    "features": [
+      "Access to all gym equipment",
+      "Locker room access",
+      "Basic fitness assessment",
+      "6 personal training sessions per month",
+      "Family fitness classes",
+      "Nutrition consultation"
+    ]
+  }
+]

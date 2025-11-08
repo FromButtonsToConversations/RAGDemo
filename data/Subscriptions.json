@@ -1,0 +1,374 @@
+[
+  {
+    "id": "d013050f-f490-4a8d-bb70-d334567c77c8",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "c04aecd8-449e-483a-a994-32c7151f16bd"
+    ],
+    "start_date": "2025-04-02",
+    "status": "active",
+    "payment_method": "cash",
+    "auto_renew": false
+  },
+  {
+    "id": "eda73a16-1acb-408c-aef3-a8ff9defa53c",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "a7c0acad-c177-4a60-a46d-bca3016c65e3"
+    ],
+    "start_date": "2025-10-24",
+    "status": "active",
+    "payment_method": "cash",
+    "auto_renew": false
+  },
+  {
+    "id": "65a2e389-f9cb-4307-9602-783c08f32cc7",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "39f95fff-7ca6-4f8b-90d0-05a80971e76b"
+    ],
+    "start_date": "2025-07-23",
+    "status": "active",
+    "payment_method": "cash",
+    "auto_renew": false
+  },
+  {
+    "id": "304cc97b-570f-44cc-84c8-f45159f57992",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "af1866d9-4cba-4306-95f5-16f4e96c9738"
+    ],
+    "start_date": "2025-06-18",
+    "status": "cancelled",
+    "payment_method": "cash",
+    "auto_renew": true
+  },
+  {
+    "id": "b77f99aa-1d4d-4a8b-855f-01d9a0706f92",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "2508d4cf-4450-4928-b298-9669219bf085"
+    ],
+    "start_date": "2025-07-21",
+    "status": "cancelled",
+    "payment_method": "credit_card",
+    "auto_renew": true
+  },
+  {
+    "id": "fcd784e5-b19d-4179-8263-ae3069c4f594",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "35dd7ec2-9a8e-408d-a31e-f89a25aa4dac"
+    ],
+    "start_date": "2025-05-23",
+    "status": "cancelled",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  },
+  {
+    "id": "5b9ed36f-ad9e-4285-99f9-c0ded7b1f624",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "61d661d4-d519-406a-988b-da6a769853ba"
+    ],
+    "start_date": "2025-04-04",
+    "status": "active",
+    "payment_method": "cash",
+    "auto_renew": true
+  },
+  {
+    "id": "a5c44136-3d57-42cd-9207-a97504d933af",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "099cd0ff-bcea-4411-b9df-b636f89e6099"
+    ],
+    "start_date": "2025-07-03",
+    "status": "active",
+    "payment_method": "cash",
+    "auto_renew": true
+  },
+  {
+    "id": "105ab499-3018-42d1-894c-f3c4886759b3",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "d52c9090-6659-428d-90d3-19d2470c16c9"
+    ],
+    "start_date": "2025-09-03",
+    "status": "cancelled",
+    "payment_method": "cash",
+    "auto_renew": true
+  },
+  {
+    "id": "a57bd84f-b87c-4369-8e1b-1d31bdbfc8ab",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "073c49d7-d5a0-4ab0-9917-823410aa846f"
+    ],
+    "start_date": "2025-03-13",
+    "status": "active",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  },
+  {
+    "id": "dc7dfecd-7f91-4705-8859-e26b2c7a3121",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "bcff407a-0ead-4de9-ba01-d51e9b7a6ca0"
+    ],
+    "start_date": "2025-05-24",
+    "status": "active",
+    "payment_method": "credit_card",
+    "auto_renew": false
+  },
+  {
+    "id": "2e8a2c24-6384-4734-88ae-55c693538282",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "52855a23-5c75-4232-bd53-c898e8a4f110"
+    ],
+    "start_date": "2025-05-22",
+    "status": "active",
+    "payment_method": "credit_card",
+    "auto_renew": true
+  },
+  {
+    "id": "60aabd40-792b-43a7-be07-c7f9ea26e9fd",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "8b240138-6fb3-47f7-b89e-8ba2dc9f3d68"
+    ],
+    "start_date": "2024-12-15",
+    "status": "paused",
+    "payment_method": "bank_transfer",
+    "auto_renew": false
+  },
+  {
+    "id": "35bb6f69-64e2-45d7-8253-96ae7e820dc0",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "45fe96c7-d2de-4e42-89d0-8c3cbff01367"
+    ],
+    "start_date": "2025-07-23",
+    "status": "active",
+    "payment_method": "cash",
+    "auto_renew": false
+  },
+  {
+    "id": "d0f78848-6b08-4dd4-8be7-f47c684708dc",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "8e05134e-651f-43aa-b01f-cf4de8306a63"
+    ],
+    "start_date": "2025-06-26",
+    "status": "active",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  },
+  {
+    "id": "3512f840-a08d-4793-9a73-7a91d37c6fb4",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "6a4dbd6f-b727-439b-a13b-7dfe24ac1f35"
+    ],
+    "start_date": "2025-07-06",
+    "status": "active",
+    "payment_method": "bank_transfer",
+    "auto_renew": false
+  },
+  {
+    "id": "e4eabdf7-d42d-49ef-b9c2-0d366ad8a87c",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "5222cbff-418f-42dc-b6ad-922cd75c7da1"
+    ],
+    "start_date": "2024-11-06",
+    "status": "active",
+    "payment_method": "credit_card",
+    "auto_renew": false
+  },
+  {
+    "id": "b65d4df9-0942-407c-b2e4-9bfe43f521f0",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "98b4b3b4-1a51-4369-89d3-4cd068a130c7"
+    ],
+    "start_date": "2024-11-02",
+    "status": "active",
+    "payment_method": "bank_transfer",
+    "auto_renew": false
+  },
+  {
+    "id": "a1f2bab5-c0b5-4e9f-9ebf-703e69154d96",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "b92af239-6892-45b6-b693-86c488e4b328"
+    ],
+    "start_date": "2025-06-20",
+    "status": "cancelled",
+    "payment_method": "credit_card",
+    "auto_renew": true
+  },
+  {
+    "id": "d57292bf-02c4-40e5-bf3f-2bd7f162c8d4",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "f5256f74-348e-413e-89f8-5190d37108b3"
+    ],
+    "start_date": "2025-02-14",
+    "status": "active",
+    "payment_method": "credit_card",
+    "auto_renew": false
+  },
+  {
+    "id": "c7b909de-35f9-4d45-918a-b6636128880f",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "8d8e5d0b-e45c-43a6-ac62-db6f21aaf937"
+    ],
+    "start_date": "2024-11-19",
+    "status": "cancelled",
+    "payment_method": "credit_card",
+    "auto_renew": false
+  },
+  {
+    "id": "40b101db-5742-49ec-aba6-cfa04bce9bc7",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "a59f4642-672d-4047-80b3-0de8e17c0bdf"
+    ],
+    "start_date": "2025-07-16",
+    "status": "active",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  },
+  {
+    "id": "9b834a6d-a453-4bcb-a572-9858d4990d0f",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "19feab00-d4df-4b0d-83bb-cb9e074f0d9d"
+    ],
+    "start_date": "2025-09-18",
+    "status": "cancelled",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  },
+  {
+    "id": "17db4633-56d1-404d-8e97-2484214cc18d",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "e6516034-7016-468c-856a-17f28d780bd3"
+    ],
+    "start_date": "2024-11-16",
+    "status": "cancelled",
+    "payment_method": "credit_card",
+    "auto_renew": false
+  },
+  {
+    "id": "3bf2ef78-0068-4bec-ac74-1f4bfaa4b8e8",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "f9fc43e9-878d-4774-90ee-d55449ba64e5"
+    ],
+    "start_date": "2025-09-05",
+    "status": "active",
+    "payment_method": "cash",
+    "auto_renew": false
+  },
+  {
+    "id": "4777e12c-274d-4f5a-be2c-359766067f46",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "7f250446-dd28-4f74-977b-336c29ff1d12"
+    ],
+    "start_date": "2025-02-02",
+    "status": "cancelled",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  },
+  {
+    "id": "1a16c7a2-fcad-4b81-bdb2-e77ac9b00caa",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "d5458c71-3539-4d01-8e5d-e9a6f2289aed"
+    ],
+    "start_date": "2024-11-25",
+    "status": "active",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  },
+  {
+    "id": "352a9bd0-7a1e-43fd-a994-6bc75144b060",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "e2f7ca0e-02d0-4b42-a981-c55d38fb93d2"
+    ],
+    "start_date": "2025-01-24",
+    "status": "cancelled",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  },
+  {
+    "id": "92894559-29a4-45c9-8f2d-ac2dfaeb13e4",
+    "plan_id": "c310bb59-c98b-4a60-8e7e-cc058f118056",
+    "member_ids": [
+      "2d2a5361-4c7e-4888-aaaa-5248bb45ad8f"
+    ],
+    "start_date": "2025-06-13",
+    "status": "active",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  },
+  {
+    "id": "f55a1cde-d15a-417f-9718-6626c9b65ed2",
+    "plan_id": "031edde0-3186-440e-8810-f4083a79c640",
+    "member_ids": [
+      "939c79dc-4bc2-4360-97d3-cc1fe3c954d3"
+    ],
+    "start_date": "2025-03-14",
+    "status": "cancelled",
+    "payment_method": "cash",
+    "auto_renew": true
+  },
+  {
+    "id": "eba5b655-51c8-478d-aaf3-0d27ed349a35",
+    "plan_id": "4e033986-378a-42cd-9946-142ef82618ff",
+    "member_ids": [
+      "5c783b8b-0c98-4636-931e-717f01544788",
+      "414c69bd-75ca-4083-b6a5-3135237f8d6d",
+      "ada67a63-992f-491e-9b6b-62670d887963",
+      "cd61583f-c9d5-4b21-b88f-3076a64e2e19"
+    ],
+    "start_date": "2025-09-14",
+    "status": "active",
+    "payment_method": "bank_transfer",
+    "auto_renew": false
+  },
+  {
+    "id": "4fbe9497-a960-4ca9-abaf-33313b75230a",
+    "plan_id": "de220d63-4240-4305-9a32-0ebc4d900904",
+    "member_ids": [
+      "2409033d-2fbe-4a7b-ad60-592ae21fb87b",
+      "3fa9aa03-b584-4a96-9613-3517e0422097",
+      "c114e1d2-fd8f-44ad-a0ae-b6b30c121f28",
+      "cb2cada0-3e2a-4802-9fca-6e075edb2511"
+    ],
+    "start_date": "2025-07-30",
+    "status": "cancelled",
+    "payment_method": "bank_transfer",
+    "auto_renew": false
+  },
+  {
+    "id": "ebd7803c-8019-41db-bc15-5ced4153b5e6",
+    "plan_id": "4e033986-378a-42cd-9946-142ef82618ff",
+    "member_ids": [
+      "19e5cd4a-07e6-4a46-a350-63df90ed3cd9",
+      "5d1e25a8-3f9d-4acb-b048-ea0401c9501a",
+      "c1ff7cc9-eae7-4f9e-b343-bb34ccf3e932",
+      "27fd1770-5de1-42c9-8454-7813f051d1bf"
+    ],
+    "start_date": "2025-01-24",
+    "status": "cancelled",
+    "payment_method": "bank_transfer",
+    "auto_renew": true
+  }
+]
